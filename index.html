@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>钟翌晗 · 个人作品集</title>
+  <title>个人作品集 · PORTFOLIO</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23B33A2E'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23F5A623'/%3E%3C/svg%3E" />
-  <meta name="description" content="钟翌晗 · 西北大学网络与新媒体 · 采写摄剪编发全链路作品集" />
+  <meta name="description" content="网络与新媒体 · 采写摄剪编发全链路作品集" />
   <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Archivo+Black&family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -13,18 +13,15 @@
 
   <!-- ===== 顶部常驻导航 ===== -->
   <header class="topnav" id="topnav">
-    <a class="topnav__logo" href="#home">
-      <span class="topnav__logo-cn">钟翌晗</span>
-      <span class="topnav__logo-en">ZHONG YIHAN</span>
+    <a class="topnav__logo" href="#works">
+      <span class="topnav__logo-cn">个人作品集</span>
+      <span class="topnav__logo-en">PORTFOLIO</span>
     </a>
     <nav class="topnav__links" id="topnavLinks" aria-label="主导航">
-      <a href="#home">首页</a>
       <a href="#about">关于</a>
       <a href="#works">作品</a>
       <a href="#photography">摄影</a>
       <a href="#digital">数智</a>
-      <a href="#contact">联系</a>
-      <a class="btn btn--resume" href="assets/resume.pdf" target="_blank" rel="noopener noreferrer">查看简历</a>
     </nav>
     <button class="topnav__burger" id="burger" aria-label="打开菜单" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -33,61 +30,12 @@
 
   <main>
 
-    <!-- ===== 01 首页 Hero ===== -->
-    <section class="hero" id="home">
-      <div class="hero__marquee" aria-hidden="true">
-        <div class="hero__marquee-track">
-          <span>NEW MEDIA · CONTENT · DESIGN · PHOTO · VIDEO · 钟翌晗 · </span>
-          <span>NEW MEDIA · CONTENT · DESIGN · PHOTO · VIDEO · 钟翌晗 · </span>
-        </div>
-      </div>
-      <div class="hero__inner">
-        <div class="hero__text">
-          <p class="hero__eyebrow">ZHONG YIHAN · PORTFOLIO</p>
-          <h1 class="hero__name">钟翌晗</h1>
-          <p class="hero__tag">西北大学 · 网络与新媒体（智能传播）<br />采 / 写 / 摄 / 剪 / 编 / 发 全链路</p>
-          <div class="hero__actions">
-            <a class="btn btn--primary" href="#works">查看作品 ↓</a>
-            <a class="btn btn--ghost" href="#contact">联系我</a>
-          </div>
-        </div>
-        <div class="hero__portrait-wrap">
-          <figure class="portrait-card" id="portraitHero">
-            <img src="images/portrait/portrait-crop.png" alt="钟翌晗个人形象照" />
-          </figure>
-        </div>
-      </div>
-      <p class="hero__scrollhint" aria-hidden="true">向下滚动了解更多</p>
-    </section>
-
-    <!-- ===== 02 个人主页 三栏 ===== -->
+    <!-- ===== 01 个人主页 三栏 ===== -->
     <section class="about" id="about">
-      <p class="landscape-hint">建议横屏浏览，体验更佳</p>
       <div class="about__grid">
 
-        <!-- 左侧：人物图像 -->
-        <aside class="about__photo">
-          <figure class="portrait-card portrait-card--about" id="portraitAbout">
-            <img src="images/portrait/portrait-crop.png" alt="钟翌晗个人形象照" />
-          </figure>
-          <p class="about__photo-name">钟翌晗 · ZHONG YIHAN</p>
-          <p class="about__photo-tag">网络与新媒体 · 采写摄剪编发</p>
-        </aside>
-
-        <!-- 右侧：个人信息 + 简历 -->
+        <!-- 右侧：教育与经历 -->
         <div class="about__info">
-          <div class="panel">
-            <p class="col-label">PROFILE · 个人信息</p>
-            <dl class="info-list info-list--two">
-              <div><dt>姓名</dt><dd>钟翌晗</dd></div>
-              <div><dt>籍贯</dt><dd>江西省新余市</dd></div>
-              <div><dt>出生年月</dt><dd>2007 年 8 月</dd></div>
-              <div><dt>学历</dt><dd>本科在读</dd></div>
-              <div><dt>手机</dt><dd>15002970381</dd></div>
-              <div><dt>邮箱</dt><dd>2025106019@stumail.nwu.edu.cn</dd></div>
-            </dl>
-          </div>
-
           <div class="panel">
             <p class="col-label">EDUCATION · 教育背景</p>
             <h3 class="panel__title">西北大学 · 网络与新媒体（智能传播）专业 · 本科</h3>
@@ -181,7 +129,7 @@
         <p class="section-sub">点击胶片帧格查看大图</p>
       </div>
       <div class="film" id="film">
-        <div class="film__reel" aria-hidden="true">YIHAN FILM</div>
+        <div class="film__reel" aria-hidden="true">FILM STRIP</div>
         <div class="film__strip" id="filmStrip"></div>
       </div>
       <div class="navrail" data-navrail="photography"></div>
@@ -204,12 +152,7 @@
         <p class="col-label">CONTACT · 联系我</p>
         <h2 class="section-title">欢迎沟通与合作</h2>
       </div>
-      <ul class="contact-list">
-        <li><span class="contact-key">邮箱</span><a href="mailto:2025106019@stumail.nwu.edu.cn">2025106019@stumail.nwu.edu.cn</a></li>
-        <li><span class="contact-key">电话</span><a href="tel:15002970381">15002970381</a></li>
-      </ul>
       <p class="contact__thanks">THANKS · 谢谢观看</p>
-      <p class="contact__sign">NAME：钟翌晗</p>
     </section>
 
   </main>

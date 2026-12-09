@@ -228,7 +228,7 @@
   function renderNav() {
     document.querySelectorAll(".crumb").forEach(function (node) {
       var key = node.getAttribute("data-crumb");
-      node.innerHTML = '<a href="#home">首页</a> / <span class="crumb__cur">' + CRUMB_LABEL[key] + "</span>";
+      node.innerHTML = '<a href="#works">作品</a> / <span class="crumb__cur">' + CRUMB_LABEL[key] + "</span>";
     });
     document.querySelectorAll(".navrail").forEach(function (node) {
       var active = node.getAttribute("data-navrail");
@@ -503,7 +503,7 @@
 
   /* ---------- 滚动入场 & 导航高亮 ---------- */
   function bindReveal() {
-    var nodes = document.querySelectorAll(".panel, .work-card, .overview-card, .section-head, .portrait-card--about");
+    var nodes = document.querySelectorAll(".panel, .work-card, .overview-card, .section-head");
     nodes.forEach(function (n) { n.classList.add("reveal"); });
     if (reduceMotion || !("IntersectionObserver" in window)) {
       nodes.forEach(function (n) { n.classList.add("in"); });

@@ -262,7 +262,7 @@ const PHOTOS = [
 ];
 
 const NAV_RAIL = [
-  { id: "home", label: "← 回到首页", target: "#home" },
+  { id: "home", label: "← 作品总览", target: "#works" },
   { id: "campus", label: "01 校园产出作品", target: "#campus" },
   { id: "internship", label: "02 实习产出作品", target: "#internship" },
   { id: "photography", label: "03 个人摄影作品", target: "#photography" },
