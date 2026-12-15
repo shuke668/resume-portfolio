@@ -12,6 +12,7 @@ const CAMPUS = {
     heading: "校园撰稿作品",
     intro: "学校官微推文文案，硬新闻与趣味类兼顾。",
     cover: "images/works/write-tweet.jpg",
+    coverTall: true,
     type: "撰稿 / 推文文案",
     items: [
       { title: "《别等下次，现在就去做！》", link: "https://mp.weixin.qq.com/s/FDrmVR6apL_yWO4pgGoosg" },
@@ -24,6 +25,7 @@ const CAMPUS = {
     heading: "校园排版编辑作品",
     intro: "参与官微多篇推文排版、编辑、校对，单篇最高阅读量 1W+。",
     cover: "images/works/layout-tweet.jpg",
+    coverTall: true,
     type: "排版 / 编辑",
     items: [
       { title: "《青春如歌 榜样如光 ｜ 向优秀的 NWUers 学习！》", link: "https://mp.weixin.qq.com/s/mKZ7DvuVr_GJMw9ZcUdLIw" },
@@ -63,9 +65,9 @@ const CAMPUS = {
     { title: "小图设计 · 权威发布", type: "小图设计", summary: "蓝黄拼贴风。", cover: "images/works/mini-05.jpg" }
   ],
   infovis: [
-    { title: "福建晋江安平桥信息可视化", type: "信息可视化", summary: "历史背景、建造材料、结构工艺、文化符号图解；稿定设计 / 豆包 / 堆友等工具。", cover: "images/works/infovis-01.jpg" },
-    { title: "匠心造物：皮影戏的材料与工艺（A3 展板）", type: "信息可视化", summary: "皮影坯料、颜料、骨架、粘合剂、工艺配方图解。", cover: "images/works/infovis-02.jpg" },
-    { title: "世界文化遗产——拉萨布达拉宫信息图解", type: "信息可视化", summary: "历史渊源、材料配方、布局体系、装饰符号、工具插图。", cover: "images/works/infovis-03.jpg" }
+    { title: "福建晋江安平桥信息可视化", type: "信息可视化", summary: "历史背景、建造材料、结构工艺、文化符号图解；稿定设计 / 豆包 / 堆友等工具。", cover: "images/works/infovis-01.jpg", coverTall: true },
+    { title: "匠心造物：皮影戏的材料与工艺（A3 展板）", type: "信息可视化", summary: "皮影坯料、颜料、骨架、粘合剂、工艺配方图解。", cover: "images/works/infovis-02.jpg", coverTall: true },
+    { title: "世界文化遗产——拉萨布达拉宫信息图解", type: "信息可视化", summary: "历史渊源、材料配方、布局体系、装饰符号、工具插图。", cover: "images/works/infovis-03.jpg", coverTall: true }
   ]
 };
 
@@ -157,7 +159,8 @@ const INTERNSHIP = {
     feature: {
       title: "《陕西省宁夏商会第四届第一次会员大会暨换届大会召开》",
       link: "https://mp.weixin.qq.com/s/6hv0FSVjBl8AXo9WA-5xhw",
-      cover: "images/works/intern-layout.jpg"
+      cover: "images/works/intern-layout.jpg",
+      coverTall: true
     },
     items: [
       { title: "西安市工商联举办网络大讲堂宣贯《民营经济促进法》及陕西《实施办法》", link: "https://mp.weixin.qq.com/s/ylCMsGy0XXkj9Bh2AY16rw" },
@@ -222,6 +225,7 @@ const INTERNSHIP = {
       summary: "公众号推文编辑标准化作业流程，明确所需工具材料、分步操作做法与完成判定，覆盖从新建图文到排版校对的全流程。",
       cover: "images/works/sop-macro.jpg",
       docKey: "sop-macro",
+      coverTall: true,
       docLabel: "查看全文"
     }
   ]

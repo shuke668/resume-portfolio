@@ -20,7 +20,8 @@
     var card = el("article", "work-card");
     var body = el("div", "work-card__body");
     if (item.cover) {
-      var cover = el("figure", "work-card__cover");
+      var coverCls = "work-card__cover" + (item.coverTall ? " work-card__cover--tall" : "");
+      var cover = el("figure", coverCls);
       cover.innerHTML = '<img src="' + item.cover + '" alt="' + item.title + '" loading="lazy" />';
       cover.addEventListener("click", function () { openImageLightbox(item.cover); });
       card.appendChild(cover);
@@ -73,13 +74,14 @@
     var sub = el("div", "subhead");
     sub.innerHTML = "<h3>" + group.heading + "</h3><p>" + group.intro + "</p>";
     wrap.appendChild(sub);
-    var grid = el("div", "card-grid");
+    var grid = el("div", "card-grid card-grid--single");
     var first = group.items[0];
     var card = workCard({
       title: first.title,
       type: group.type,
       summary: group.intro,
       cover: group.cover,
+      coverTall: group.coverTall,
       link: first.link,
       cta: "查看推送"
     });
@@ -173,12 +175,13 @@
     sub.innerHTML = "<h3>" + INTERNSHIP.layouts.heading + "</h3><p>" + INTERNSHIP.layouts.intro + "</p>";
     wrap.appendChild(sub);
 
-    var layoutGrid = el("div", "card-grid");
+    var layoutGrid = el("div", "card-grid card-grid--single");
     layoutGrid.appendChild(workCard({
       title: INTERNSHIP.layouts.feature.title,
       type: INTERNSHIP.layouts.type,
       summary: "代表排版篇目，点击查看推送原文。",
       cover: INTERNSHIP.layouts.feature.cover,
+      coverTall: INTERNSHIP.layouts.feature.coverTall,
       link: INTERNSHIP.layouts.feature.link,
       cta: "查看推送"
     }));
